@@ -1,0 +1,71 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.image-wrap {
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  border-bottom: 1px solid #eee;
+}
+
+.image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.no-image {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+  background: #fafafa;
+  border: 1px dashed #ddd;
+  border-radius: 4px;
+  font-weight: 600;
+  letter-spacing: .2px;
+}
+
+.card-body {
+  padding: 14px 16px 12px;
+}
+
+.title {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.muted {
+  margin: 0 0 10px;
+  opacity: .8;
+  font-size: .98rem;
+  line-height: 1.4;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.price {
+  font-size: 1.2rem;
+}
+
+.actions {
+  margin-top: 8px;
+}

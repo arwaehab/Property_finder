@@ -1,0 +1,72 @@
+:host {
+  display: block;
+  margin-top: 28px;
+}
+
+.filter-card {
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  margin-bottom: 20px;
+}
+
+.filter-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline-start: 16px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 16px;
+}
+
+.filter-grid .mat-mdc-form-field {
+  grid-column: span 12;
+}
+
+.actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 8px 16px 16px;
+}
+
+mat-card-actions.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 8px 16px 16px;
+}
+
+.btn-apply.mat-mdc-raised-button {
+  background-color: #16a34a;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(22, 163, 74, 0.2);
+}
+
+.btn-apply.mat-mdc-raised-button:hover {
+  filter: brightness(0.96);
+}
+
+.btn-reset.mat-mdc-stroked-button {
+  border-color: #16a34a;
+  color: #16a34a;
+}
+
+.btn-reset.mat-mdc-stroked-button:hover {
+  background: rgba(22, 163, 74, 0.06);
+}
+
+@media (min-width: 900px) {
+  .filter-grid .mat-mdc-form-field {
+    grid-column: span 3;
+  }
+}

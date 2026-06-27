@@ -1,0 +1,36 @@
+<div class="grid">
+  <mat-card class="card" *ngFor="let p of filtered; trackBy: trackById" (click)="go(p.id)">
+    <div class="image-wrap">
+      <ng-container *ngIf="p.imageUrl && !hasError(p.id); else noImg">
+        <img [src]="p.imageUrl" (error)="markError(p.id)" alt="" />
+      </ng-container>
+      <ng-template #noImg>
+        <div class="no-image">No available image</div>
+      </ng-template>
+    </div>
+
+    <div class="card-body">
+      <h3 class="title">{{ p.title }}</h3>
+      <p class="muted">
+        {{ p.location }} • {{ p.area }} m² • {{ p.bedrooms }} bd / {{ p.bathrooms }} ba
+      </p>
+
+      <div class="row">
+        <mat-chip-set aria-label="Type">
+          <mat-chip color="primary" selected>{{ p.type | titlecase }}</mat-chip>
+        </mat-chip-set>
+        <strong class="price">{{ p.price | number:'1.0-0' }} EGP</strong>
+      </div>
+
+      <div class="actions">
+        <button mat-button color="primary" (click)="$event.stopPropagation(); go(p.id)">
+          View details
+        </button>
+      </div>
+    </div>
+  </mat-card>
+</div>
+
+<div class="no-results" *ngIf="filtered && !filtered.length">
+  No properties match your filters.
+</div>

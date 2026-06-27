@@ -1,0 +1,140 @@
+:root {
+  --brand-accent: #60a5fa;
+  --stroke: rgba(96, 165, 250, .28);
+  --stroke-hover: rgba(96, 165, 250, .5);
+  --footer-max: 1440px;
+}
+
+.footer-toolbar {
+  background: #0f172a;
+  color: #cbd5e1;
+  min-height: 180px;
+  padding-block: 32px;
+  padding-inline: 28px;
+  box-shadow: 0 -1px 0 rgba(2, 6, 23, .35) inset;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  gap: 32px 52px;
+  align-items: start;
+  width: 100%;
+  max-width: var(--footer-max);
+  margin: 0 auto;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+.brand-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.logo {
+  color: var(--brand-accent);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.brand-name {
+  color: #e2e8f0;
+  font-weight: 700;
+  letter-spacing: .2px;
+}
+
+.rights {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.brand-mark {
+  color: var(--brand-accent);
+  font-weight: 700;
+}
+
+.footer-text {
+  opacity: .92;
+}
+
+/* --- Contact / Location --- */
+.col .line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0;
+}
+
+.col .line .material-symbols-rounded {
+  font-size: 20px;
+  color: var(--brand-accent);
+}
+
+.col a {
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: color .15s ease, border-color .15s ease;
+}
+
+.col a:hover {
+  color: #ffffff;
+}
+
+address {
+  margin: 0;
+  font-style: normal;
+}
+
+.social {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.social-btn {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--brand-accent);
+  border: 1px solid var(--stroke);
+  transition: color .18s ease, border-color .18s ease, transform .08s ease;
+}
+
+.social-btn:hover {
+  background: transparent;
+  color: #ffffff;
+  border-color: var(--stroke-hover);
+  transform: translateY(-1px);
+}
+
+.social-btn:active {
+  transform: translateY(0);
+}
+
+/* --- Responsive --- */
+@media (max-width: 1200px) {
+  .footer-container {
+    gap: 26px 36px;
+  }
+}
+
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .footer-toolbar {
+    padding-block: 28px;
+    min-height: unset;
+  }
+}

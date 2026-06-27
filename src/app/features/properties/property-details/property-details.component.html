@@ -1,0 +1,69 @@
+<div class="topbar">
+  <a class="back-btn" routerLink="/properties" aria-label="Back to properties">
+    <span class="material-symbols-rounded">arrow_back</span>
+    Back
+  </a>
+</div>
+
+<!-- Card -->
+<mat-card *ngIf="property$ | async as p" class="details">
+  <div class="hero">
+    <ng-container *ngIf="p.imageUrl; else noHero">
+      <img [src]="p.imageUrl" alt="{{ p.title }}" />
+    </ng-container>
+    <ng-template #noHero>
+      <div class="no-image-hero">No available image</div>
+    </ng-template>
+  </div>
+
+  <div class="content">
+    <div class="header">
+      <h2>{{ p.title }}</h2>
+      <h3 class="price">
+        {{ p.price | number:'1.0-0' }} <span class="currency">EGP</span>
+      </h3>
+    </div>
+
+    <div class="meta">
+      <span class="chip primary">{{ p.type }}</span>
+      <span class="chip">{{ p.area }} m²</span>
+      <span class="chip">{{ p.bedrooms }} bd</span>
+      <span class="chip">{{ p.bathrooms }} ba</span>
+      <span class="chip">{{ p.location }}</span>
+    </div>
+
+    <div class="divider"></div>
+
+    <p class="desc" *ngIf="p.description">{{ p.description }}</p>
+
+    <div class="facts">
+      <div class="fact">
+        <span class="label">Location</span>
+        {{ p.location }}
+      </div>
+      <div class="fact">
+        <span class="label">Type</span>
+        {{ p.type }}
+      </div>
+      <div class="fact">
+        <span class="label">Area</span>
+        {{ p.area }} m²
+      </div>
+      <div class="fact">
+        <span class="label">Bedrooms</span>
+        {{ p.bedrooms }}
+      </div>
+      <div class="fact">
+        <span class="label">Bathrooms</span>
+        {{ p.bathrooms }}
+      </div>
+      <div class="fact">
+        <span class="label">Price / m²</span>
+        <ng-container *ngIf="p.area; else dash">
+          {{ (p.price / p.area) | number:'1.0-0' }} EGP
+        </ng-container>
+        <ng-template #dash>—</ng-template>
+      </div>
+    </div>
+  </div>
+</mat-card>

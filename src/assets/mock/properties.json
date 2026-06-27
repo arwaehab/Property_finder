@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Modern Apartment",
+    "location": "Nasr City",
+    "price": 3500000,
+    "type": "Apartment",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 150,
+    "imageUrl": "assets/img/ModernApartment.jpg",
+    "description": "Near services"
+  },
+  {
+    "id": 2,
+    "title": "Cozy Studio",
+    "location": "Sheikh Zayed",
+    "price": 1500000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 55,
+    "imageUrl": "assets/img/CozyStudio.jpg",
+    "description": "Perfect for singles"
+  },
+  {
+    "id": 3,
+    "title": "Luxury Villa",
+    "location": "New Cairo",
+    "price": 12000000,
+    "type": "Villa",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area": 420,
+    "imageUrl": "assets/img/LuxuryVilla.jpg",
+    "description": "Private garden & pool"
+  },
+  {
+    "id": 4,
+    "title": "Penthouse",
+    "location": "North Coast",
+    "price": 9800000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 350,
+    "imageUrl": "assets/img/penthouse.webp",
+    "description": "Top-floor penthouse with panoramic views"
+  },
+  {
+    "id": 5,
+    "title": "Beachfront Chalet",
+    "location": "Hurghada",
+    "price": 5200000,
+    "type": "Chalet",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 180,
+    "imageUrl": "assets/img/beachfront-chalet.jpg",
+    "description": "Sea view, private beach access"
+  },
+  {
+    "id": 6,
+    "title": "Seafront Villa",
+    "location": "El Gouna",
+    "price": 14500000,
+    "type": "Villa",
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "area": 500,
+    "imageUrl": "assets/img/seafront-villa.jpg",
+    "description": "Direct sea view, private beach"
+  }
+]
